@@ -1,20 +1,17 @@
-<!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>App de Gestión de Tareas</title>
+    <title>.::App con BD local::.</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <h1>Lista de Tareas</h1>
-    <input type="text" id="nuevaTarea" placeholder="Ingresa nueva tarea">
-    <button id="agregarTarea" onclick="agregarTexto()">Agregar Tarea</button>
-    <ul id="listaTareas">
-        
-    </ul>
-</body>
+    <h1>Gestión de Tareas con BD local</h1>
+    <input id="task-input" type="text" placeholder="Escriba una tarea">
+    <button onclick="addTask()">+</button>
+    <div id="tasks"></div>
 
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="./script.js"></script>
 </body>
 </html>
